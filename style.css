@@ -1,0 +1,117 @@
+/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 30px;
+  background: #2c3e50;
+  color: white;
+}
+
+header h1 {
+  font-size: 28px;
+}
+
+header p {
+  font-size: 18px;
+}
+
+/* Tentang Saya */
+.about {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 10%;
+  gap: 40px;
+  background: #ffffff;
+}
+
+.about-left img {
+  width: 220px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.about-right {
+  flex: 1;
+}
+
+.about-right h2 {
+  margin-bottom: 15px;
+  color: #2c3e50;
+}
+
+/* Experience */
+section {
+  padding: 40px 10%;
+  background: #fdfdfd;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+section h2 {
+  margin-bottom: 15px;
+  color: #2c3e50;
+}
+
+ul {
+  list-style: disc inside;
+  padding-left: 20px;
+}
+
+/* Gallery */
+.gallery {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.gallery img {
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+/* Submit Section */
+.submit-section button {
+  padding: 10px 20px;
+  background: #2c3e50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.submit-section button:hover {
+  background: #34495e;
+}
+
+#submitMessage {
+  margin-top: 15px;
+  color: green;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #2c3e50;
+  color: white;
+  margin-top: 20px;
+  border-radius: 8px 8px 0 0;
+}
